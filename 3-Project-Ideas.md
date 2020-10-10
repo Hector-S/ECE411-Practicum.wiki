@@ -9,4 +9,4 @@ Controller: ATmega32
 
 Sensors: Photodiodes and IR LEDs for capturing data. Switches/knobs for controlling power, speed, and volume.
 
-Actuators: A motor to spin the disk.
+Actuators: A motor to spin the disk and a speaker to play the audio.
