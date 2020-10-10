@@ -1,0 +1,1 @@
+Three project ideas for the ECE411 Practicum Project.
