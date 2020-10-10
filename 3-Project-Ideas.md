@@ -3,6 +3,9 @@ This page is for listing three ideas for our ECE411 Practicum Project, one of wh
 
 **Idea 1: Physical Disk Player**
 Description:
+
 Controller:
+
 Sensors:
+
 Actuators:
