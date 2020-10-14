@@ -20,4 +20,4 @@ Controller: Atmega32
 
 Sensors: Thermocouple sensor, push-buttons
 
-Actuators: Heat control
+Actuators: Heat control from transistor switch
