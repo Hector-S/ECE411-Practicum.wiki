@@ -10,3 +10,14 @@ Controller: ATmega32
 Sensors: Photodiodes and IR LEDs for capturing data. Switches/knobs for controlling power, speed, and volume.
 
 Actuators: A motor to spin the disk and a speaker to play the audio.
+
+
+**Idea 2: Soldering Pen**
+
+Description: The soldering pen uses an active tip with an attached thermocouple sensor. This is connected to a controller which supplies or restricts current to keep the temperature at a set level. Temperature controls are handled through a small LCD screen and two push buttons. Power would be supplied by a wall wart in the first iteration.
+
+Controller: Atmega32
+
+Sensors: Thermocouple sensor, push-buttons
+
+Actuators: Heat control
