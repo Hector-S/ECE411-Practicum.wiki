@@ -3,7 +3,7 @@ This page is for listing three ideas for our ECE411 Practicum Project, one of wh
 
 **Idea 1: Physical Disk Player**
 
-Description: The Physical Disk Player (PDP) is a device that plays a disk whose data has been physically by the user. First the user must have a physical disk (created by us) that can have its bits altered by hand (think Lego). Then they must insert the disk into the device, which will decode the disk and play music/tones based off the given data.
+Description: The Physical Disk Player (PDP) is a device that plays a disk whose data has been physically set by the user. First the user must have a physical disk (created by us) that can have its bits altered by hand (think Lego). Then they must insert the disk into the device, which will decode the disk and play music/tones based off the given data.
 
 Controller: ATmega32
 
