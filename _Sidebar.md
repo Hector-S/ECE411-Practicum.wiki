@@ -2,3 +2,4 @@
 * [Home Page](https://github.com/Hector-S/ECE411-Practicum/wiki)
 * Planning
   * [3 Project Ideas](https://github.com/Hector-S/ECE411-Practicum/wiki/3-Project-Ideas)
+* [Project Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Project-Schematic)
