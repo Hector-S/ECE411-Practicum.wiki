@@ -5,3 +5,4 @@
 * [Preliminary Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Preliminary-Schematic)
 * [Rough Draft Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Rough-Draft-Schematic)
 * [Breadboard Picture(s)](https://github.com/Hector-S/ECE411-Practicum/wiki/Breadboard-Picture)
+* [Bill of Materials](https://github.com/Hector-S/ECE411-Practicum/wiki/BOM)
