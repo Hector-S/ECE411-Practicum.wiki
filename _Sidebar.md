@@ -3,4 +3,4 @@
 * Planning
   * [3 Project Ideas](https://github.com/Hector-S/ECE411-Practicum/wiki/3-Project-Ideas)
 * [Preliminary Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Preliminary-Schematic)
-* [Rough Draft Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Rough-Schematic)
+* [Rough Draft Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Rough-Draft-Schematic)
