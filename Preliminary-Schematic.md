@@ -1,1 +1,1 @@
-![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Schematics/Complete%20Project%20Schematic.PNG)
+![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Schematics/Legacy%20Project%20Schematic/Complete%20Project%20Schematic.PNG)
