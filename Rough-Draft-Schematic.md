@@ -1,0 +1,1 @@
+![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Schematics/Final%20Project%20Schematic/Final%20Project%20Schematic.pdf)
