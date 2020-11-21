@@ -1,0 +1,1 @@
+![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Documentation/Block%20Diagrams/MHDP%20Block%20Diagram.jpg)
