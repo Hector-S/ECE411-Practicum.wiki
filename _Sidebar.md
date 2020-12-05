@@ -16,3 +16,4 @@
   * [Sound Control Test Circuit](https://github.com/Hector-S/ECE411-Practicum/wiki/Sound-Control-Test-Circuit)
   * [Assembled Board](https://github.com/Hector-S/ECE411-Practicum/wiki/Assembled-Board)
   * [Board Front](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Front)
+  * [Board Back](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Back)
