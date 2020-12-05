@@ -12,5 +12,6 @@
   * [Final Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Final-Schematic)
   * [Board Layout (Both Layers)](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Layout-(Both-Layers))
   * [Board Layout Front](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Layout-Front)
+[https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Layout-Rear](Board Layout Rear)
 * Physical Pictures
   * [Breadboard Picture(s)](https://github.com/Hector-S/ECE411-Practicum/wiki/Breadboard-Picture)
