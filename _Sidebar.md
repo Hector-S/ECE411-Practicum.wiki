@@ -10,5 +10,6 @@
 * Final Schematic
 * Digital Pictures
   * [Final Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Final-Schematic)
+  * [Board Layout (Both Layers)](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Layout-(Both-Layers))
 * Physical Pictures
   * [Breadboard Picture(s)](https://github.com/Hector-S/ECE411-Practicum/wiki/Breadboard-Picture)
