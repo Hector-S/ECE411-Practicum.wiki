@@ -8,5 +8,6 @@
 * Block Diagrams
   * [Block Diagrams](https://github.com/Hector-S/ECE411-Practicum/wiki/Block-Diagrams)
 * Final Schematic
+* Digital Pictures
 * Physical Pictures
   * [Breadboard Picture(s)](https://github.com/Hector-S/ECE411-Practicum/wiki/Breadboard-Picture)
