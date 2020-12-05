@@ -7,7 +7,6 @@
   * [Bill of Materials](https://github.com/Hector-S/ECE411-Practicum/wiki/Bill-of-Materials)
 * Block Diagrams
   * [Block Diagrams](https://github.com/Hector-S/ECE411-Practicum/wiki/Block-Diagrams)
-* Final Schematic
 * Digital Pictures
   * [Final Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Final-Schematic)
   * [Board Layout (Both Layers)](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Layout-(Both-Layers))
