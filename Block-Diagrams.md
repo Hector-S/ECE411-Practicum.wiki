@@ -1,1 +1,2 @@
 ![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Documentation/Block%20Diagrams/MHDP%20Block%20Diagram.jpg)
+![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Documentation/Block%20Diagrams/Motor%20Speed%20State%20Diagram.PNG)
