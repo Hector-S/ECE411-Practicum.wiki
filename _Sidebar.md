@@ -2,8 +2,11 @@
 * [Home Page](https://github.com/Hector-S/ECE411-Practicum/wiki)
 * Planning
   * [3 Project Ideas](https://github.com/Hector-S/ECE411-Practicum/wiki/3-Project-Ideas)
-* [Preliminary Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Preliminary-Schematic)
-* [Rough Draft Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Rough-Draft-Schematic)
-* [Breadboard Picture(s)](https://github.com/Hector-S/ECE411-Practicum/wiki/Breadboard-Picture)
-* [Bill of Materials](https://github.com/Hector-S/ECE411-Practicum/wiki/Bill-of-Materials)
-* [Block Diagrams](https://github.com/Hector-S/ECE411-Practicum/wiki/Block-Diagrams)
+  * [Preliminary Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Preliminary-Schematic)
+  * [Rough Draft Schematic](https://github.com/Hector-S/ECE411-Practicum/wiki/Rough-Draft-Schematic)
+  * [Bill of Materials](https://github.com/Hector-S/ECE411-Practicum/wiki/Bill-of-Materials)
+* Block Diagrams
+  * [Block Diagrams](https://github.com/Hector-S/ECE411-Practicum/wiki/Block-Diagrams)
+* Final Schematic
+* Physical Pictures
+  * [Breadboard Picture(s)](https://github.com/Hector-S/ECE411-Practicum/wiki/Breadboard-Picture)
