@@ -14,3 +14,4 @@
   * [Board Layout Rear](https://github.com/Hector-S/ECE411-Practicum/wiki/Board-Layout-Rear)
 * Physical Pictures
   * [Sound Control Test Circuit](https://github.com/Hector-S/ECE411-Practicum/wiki/Sound-Control-Test-Circuit)
+  * [Assembled Board](https://github.com/Hector-S/ECE411-Practicum/wiki/Assembled-Board)
