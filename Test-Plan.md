@@ -1,1 +1,1 @@
-![](https://github.com/Hector-S/ECE411-Practicum/blob/main/Documentation/ECE411%20Test%20Plan.pdf)
+![Click here](https://github.com/Hector-S/ECE411-Practicum/blob/main/Documentation/ECE411%20Test%20Plan.pdf)
